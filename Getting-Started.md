@@ -10,7 +10,7 @@ DQ-MeeRKat is a Java maven project and in order to build the sources you need th
 The project is known to work with Eclipse and IntelliJ (see Notes for IntelliJ).
 
 # External Prerequisites
-To facilitate an easy start with DQ-MeeRKat and no version conflicts, we provide the files for the three required external tools within the GitHub project.
+To facilitate an easy start with DQ-MeeRKat and no version conflicts, we provide the files for the required external tools (Grafana and InfluxDB) within the GitHub project.
 
 ## InfluxDB *(required)* 
 
