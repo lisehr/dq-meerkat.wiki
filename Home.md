@@ -1,1 +1,1 @@
-Welcome to the dq-meerkat wiki!
+Welcome to the DQ-MeeRKat wiki!
