@@ -57,7 +57,7 @@ Setup - Create new repository:<br>
 * Leave default settings for remaining options
 Restart GraphDB and explore graph via Explore - Graphs overview.
 
-# Next stepse
+# Next steps
 You have now set up DQ-MeeRKat and the additional required or optional tools.
 
 As a next step you can:
