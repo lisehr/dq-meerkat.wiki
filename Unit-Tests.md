@@ -34,7 +34,7 @@ All tests of profile metrics in this package are run with the `id` column of the
   - [x] Long
   - [x] Double
 ## Dependency
-no tests implemented yet
+  - [x] KeyCandidate (for Boolean value, not for Number value)
 
 ## Histogram
 - [x] Long
